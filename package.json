@@ -1,0 +1,13 @@
+{
+  "name": "arcade-royale",
+  "version": "1.0.0",
+  "description": "Static casino-style arcade with seeded RNG",
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "serve": "npx http-server ."
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

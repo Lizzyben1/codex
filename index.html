@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arcade Royale</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <header class="app-header" role="banner">
+    <h1 tabindex="0">Arcade Royale</h1>
+    <button id="audio-toggle" aria-pressed="false" aria-label="Toggle sound" class="ghost-button">🔊</button>
+  </header>
+  <main class="app-main" role="main">
+    <section class="game-panel" aria-live="polite">
+      <div class="game-selector" role="tablist" aria-label="Game selection"></div>
+      <canvas id="game-canvas" width="800" height="400" role="img" aria-label="Game visualizations"></canvas>
+      <div id="game-controls"></div>
+    </section>
+    <aside class="status-panel" aria-label="Player status">
+      <section id="bankroll-display" aria-live="polite"></section>
+      <section id="history-log" aria-live="polite" aria-atomic="false"></section>
+      <section id="settings-panel" aria-label="Game settings"></section>
+    </aside>
+  </main>
+  <footer class="app-footer">
+    <p>&copy; <span id="current-year"></span> Arcade Royale. Play responsibly.</p>
+  </footer>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
